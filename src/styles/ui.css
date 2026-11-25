@@ -1,0 +1,78 @@
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.logo--lg {
+  font-size: 1.875rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.btn--full {
+  width: 100%;
+}
+.btn--primary {
+  background: var(--primary);
+}
+.btn--primary:hover {
+  background: #2543d6;
+}
+.btn--outline {
+  border: 1px solid var(--border);
+}
+.btn--outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.15);
+}
+.btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.field__label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.field__wrap {
+  position: relative;
+}
+.field__input {
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font-size: 0.875rem;
+}
+.field__input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+.field__input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+.field__toggle {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
