@@ -61,7 +61,7 @@
   align-items: flex-end;
   min-height: 70vh;
   padding: 8rem 1rem 4rem;
-  background: linear-gradient(135deg, #1e1b4b, #0f172a 50%, var(--bg));
+  background: var(--bg) url("/images/hero.png") center top / cover no-repeat;
 }
 .hero::after {
   content: "";
@@ -276,4 +276,85 @@
   .footer__inner {
     grid-template-columns: 2fr 1fr 1fr;
   }
+}
+
+/* Tombol ubah & hapus pada card */
+.card__actions {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  z-index: 1;
+  display: flex;
+  gap: 0.25rem;
+}
+.card__actions button {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  font-size: 0.75rem;
+}
+.card__actions button:hover {
+  background: var(--primary);
+}
+
+/* Form film & status */
+.movie-form {
+  display: grid;
+  gap: 0.75rem;
+  width: calc(100% - 2rem);
+  max-width: 32rem;
+  margin: 0 auto;
+  scroll-margin-top: 5rem;
+}
+.movie-form input,
+.movie-form select {
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: #fff;
+  font: inherit;
+  font-size: 0.875rem;
+}
+.movie-form__actions {
+  display: flex;
+  gap: 0.75rem;
+}
+.status {
+  padding: 0 1rem;
+}
+.status--error {
+  color: #f87171;
+}
+
+/* Poster asli: judul diberi latar gelap, tombol muncul saat disorot */
+.card__info {
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+}
+.card__img ~ .card__info {
+  background: rgba(0, 0, 0, 0.92);
+}
+@media (hover: hover) {
+  .card__actions {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .card:hover .card__actions,
+  .card:focus-within .card__actions {
+    opacity: 1;
+  }
+}
+.home-main {
+  margin-top: 0;
+}
+/* Latar pekat hanya untuk card lebar, karena gambarnya sudah berisi teks */
+.card:not(.card--landscape) .card__img ~ .card__info {
+  min-height: 0;
+  padding-top: 2rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 50%, transparent);
 }

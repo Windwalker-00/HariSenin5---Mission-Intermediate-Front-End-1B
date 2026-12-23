@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   padding: 2.5rem 1rem;
-  background: radial-gradient(ellipse at top, #2a2f4a, #181a1c 70%);
+  background: #181a1c center / cover no-repeat;
 }
 .auth__card {
   width: 100%;

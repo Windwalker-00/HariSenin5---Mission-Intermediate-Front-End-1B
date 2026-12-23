@@ -1,8 +1,11 @@
 import Logo from "../ui/Logo";
 
-export default function AuthLayout({ title, subtitle, children }) {
+export default function AuthLayout({ title, subtitle, background, children }) {
   return (
-    <main className="auth">
+    <main
+      className="auth"
+      style={{ backgroundImage: `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(${background})` }}
+    >
       <div className="auth__card">
         <div className="auth__header">
           <Logo large />

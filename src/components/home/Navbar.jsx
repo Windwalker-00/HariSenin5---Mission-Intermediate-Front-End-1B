@@ -22,7 +22,7 @@ export default function Navbar() {
         </div>
 
         <div className="navbar__right">
-          <div className="navbar__avatar" />
+          <img src="/images/avatar.png" alt="Profil" className="navbar__avatar" />
           <Link to="/login">Keluar</Link>
         </div>
 
